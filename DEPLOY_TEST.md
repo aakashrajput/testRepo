@@ -1,0 +1,1 @@
+Survived a gateway deploy on 22 Dec 2026.
